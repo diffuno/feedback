@@ -1,0 +1,30 @@
+name: General feedback
+description: Share impressions, usability notes, or questions about Diffuno.
+title: "[Feedback]: "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository is public. Do not include credentials, tokens, or private source code.
+  - type: input
+    id: topic
+    attributes:
+      label: Topic or area
+      placeholder: "Diff viewer, keyboard shortcuts, onboarding, documentation..."
+    validations:
+      required: false
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your feedback
+      description: What worked well, what felt unclear, or what would make Diffuno more useful for your daily work?
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Diffuno version & operating system
+      placeholder: "0.0.25 on macOS arm64"
+    validations:
+      required: false

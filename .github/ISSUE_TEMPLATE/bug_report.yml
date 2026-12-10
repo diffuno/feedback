@@ -1,0 +1,70 @@
+name: Bug report
+description: Report broken behavior, crashes, or UI defects in Diffuno.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository is public. Do not attach credentials, tokens, API keys, or private source code.
+        For security vulnerabilities or sensitive privacy issues, email privacy@diffuno.com instead.
+  - type: input
+    id: version
+    attributes:
+      label: Diffuno version
+      description: Find this in About Diffuno or Settings → Updates.
+      placeholder: "0.0.25"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Operating system and architecture
+      options:
+        - macOS (Apple Silicon / arm64)
+        - macOS (Intel / x64)
+        - Windows (x64)
+        - Linux AppImage (x64)
+        - Linux Debian / Ubuntu .deb (x64)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the bug clearly and concisely.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Provide the exact sequence of actions that triggers the issue.
+      placeholder: |
+        1. Open...
+        2. Click...
+        3. Observe...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen instead?
+    validations:
+      required: false
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics, logs, or screenshots
+      description: Optional. You can export a redacted Support Bundle from Settings → Diagnostics and note relevant excerpts here.
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: Public repository check
+      options:
+        - label: I removed any credentials, tokens, API keys, and private source code before submitting.
+          required: true

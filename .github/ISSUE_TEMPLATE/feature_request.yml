@@ -1,0 +1,45 @@
+name: Feature request
+description: Propose a new capability or workflow improvement for Diffuno.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository is public. Avoid sharing private source code, credentials, or confidential repository details.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Diffs & Git history
+        - Editor & search
+        - Agents & chat
+        - Terminal & debugging
+        - Kanban & collaboration
+        - Settings & diagnostics
+        - Website & downloads
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or workflow
+      description: Describe the task you are trying to complete and where Diffuno gets in the way.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe how you would expect the feature or workflow to work.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Optional examples, screenshots, or related workflows.
+    validations:
+      required: false

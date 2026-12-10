@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Diffuno Product Guide
+    url: https://diffuno.com/docs
+    about: Read documentation for views, Git workflows, agents, and settings.
+  - name: Diffuno FAQ
+    url: https://diffuno.com/faq
+    about: Common questions about platforms, pricing, privacy, and architecture.
+  - name: Diffuno Changelog
+    url: https://diffuno.com/changelog
+    about: Browse release notes for published desktop builds.
