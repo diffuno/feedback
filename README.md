@@ -1,4 +1,4 @@
-# Diffuno Feedback & Changelogs
+# Diffuno Feedback
 
 One workspace for every change. Diffuno brings diffs, Git history, editing, debugging, terminal workflows, collaboration, and repository-aware agents into one desktop workspace.
 
@@ -6,23 +6,24 @@ Diffuno's application source code is closed and maintained in a private reposito
 
 - **Bug reports** and reproducible issues
 - **Feature requests** and product feedback
-- **Release changelogs** in [`changelogs/`](./changelogs/)
+
+For release notes and version history, see [diffuno/changelog](https://github.com/diffuno/changelog) or browse [diffuno.com/changelog](https://diffuno.com/changelog).
 
 ## Links
 
 - Website: [diffuno.com](https://diffuno.com)
 - Download Diffuno: [diffuno.com/download](https://diffuno.com/download)
 - Product Guide: [diffuno.com/docs](https://diffuno.com/docs)
-- Changelog: [diffuno.com/changelog](https://diffuno.com/changelog)
+- Changelog: [diffuno.com/changelog](https://diffuno.com/changelog) ([diffuno/changelog](https://github.com/diffuno/changelog))
 - Feedback hub: [diffuno.com/feedback](https://diffuno.com/feedback)
 
 ## Reporting an issue or sharing feedback
 
 All issue reports and feature requests are tracked through GitHub Issues in this repository. Before opening a new issue, search existing issues to avoid duplicates.
 
-- [Report a bug](https://github.com/DrBlury/diffuno-feedback/issues/new?template=bug_report.yml)
-- [Request a feature](https://github.com/DrBlury/diffuno-feedback/issues/new?template=feature_request.yml)
-- [Share general feedback](https://github.com/DrBlury/diffuno-feedback/issues/new?template=feedback.yml)
+- [Report a bug](https://github.com/diffuno/feedback/issues/new?template=bug_report.yml)
+- [Request a feature](https://github.com/diffuno/feedback/issues/new?template=feature_request.yml)
+- [Share general feedback](https://github.com/diffuno/feedback/issues/new?template=feedback.yml)
 
 ### What to include in a bug report
 
@@ -37,7 +38,3 @@ Everything posted in this repository is public.
 
 - **Do not** attach credentials, API keys, authentication tokens, personal data, or private source code.
 - **Security vulnerabilities and privacy issues** should not be filed as public GitHub issues. Report them privately to [privacy@diffuno.com](mailto:privacy@diffuno.com).
-
-## Changelogs
-
-Release notes live under [`changelogs/`](./changelogs/) as one Markdown file per SemVer release (for example `changelogs/0.0.25.md`). Files added to `changelogs/` are automatically published on [diffuno.com/changelog](https://diffuno.com/changelog). See [`changelogs/README.md`](./changelogs/README.md) for the file format.
