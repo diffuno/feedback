@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Diffuno mark</title>
+  <desc id="desc">A letter D split along a diagonal seam, its two halves representing two versions of a change brought into one workspace.</desc>
+  <defs>
+    <path
+      id="mark"
+      fill-rule="evenodd"
+      d="M30 20h89c65 0 107 42 107 108s-42 108-107 108H30V20Zm48 47v122h41c36 0 59-24 59-61s-23-61-59-61H78Z"
+    />
+    <clipPath id="half-top"><path d="M-40 -40H300V30L-40 245Z" /></clipPath>
+    <clipPath id="half-bottom"><path d="M-40 245L300 30V300H-40Z" /></clipPath>
+  </defs>
+  <g transform="translate(8 0)">
+    <g transform="translate(-10 -16)">
+      <use href="#mark" fill="#75bfff" clip-path="url(#half-top)" />
+    </g>
+    <g transform="translate(10 16)">
+      <use href="#mark" fill="#f7f5f0" clip-path="url(#half-bottom)" />
+    </g>
+  </g>
+</svg>
